@@ -1,0 +1,15 @@
+/Users/javier/works/Taller/tl1-tp10-2026-MauroTorresGit/Tareas/bin/Debug/net10.0/Tareas
+/Users/javier/works/Taller/tl1-tp10-2026-MauroTorresGit/Tareas/bin/Debug/net10.0/Tareas.deps.json
+/Users/javier/works/Taller/tl1-tp10-2026-MauroTorresGit/Tareas/bin/Debug/net10.0/Tareas.runtimeconfig.json
+/Users/javier/works/Taller/tl1-tp10-2026-MauroTorresGit/Tareas/bin/Debug/net10.0/Tareas.dll
+/Users/javier/works/Taller/tl1-tp10-2026-MauroTorresGit/Tareas/bin/Debug/net10.0/Tareas.pdb
+/Users/javier/works/Taller/tl1-tp10-2026-MauroTorresGit/Tareas/obj/Debug/net10.0/Tareas.GeneratedMSBuildEditorConfig.editorconfig
+/Users/javier/works/Taller/tl1-tp10-2026-MauroTorresGit/Tareas/obj/Debug/net10.0/Tareas.AssemblyInfoInputs.cache
+/Users/javier/works/Taller/tl1-tp10-2026-MauroTorresGit/Tareas/obj/Debug/net10.0/Tareas.AssemblyInfo.cs
+/Users/javier/works/Taller/tl1-tp10-2026-MauroTorresGit/Tareas/obj/Debug/net10.0/Tareas.csproj.CoreCompileInputs.cache
+/Users/javier/works/Taller/tl1-tp10-2026-MauroTorresGit/Tareas/obj/Debug/net10.0/Tareas.sourcelink.json
+/Users/javier/works/Taller/tl1-tp10-2026-MauroTorresGit/Tareas/obj/Debug/net10.0/Tareas.dll
+/Users/javier/works/Taller/tl1-tp10-2026-MauroTorresGit/Tareas/obj/Debug/net10.0/refint/Tareas.dll
+/Users/javier/works/Taller/tl1-tp10-2026-MauroTorresGit/Tareas/obj/Debug/net10.0/Tareas.pdb
+/Users/javier/works/Taller/tl1-tp10-2026-MauroTorresGit/Tareas/obj/Debug/net10.0/Tareas.genruntimeconfig.cache
+/Users/javier/works/Taller/tl1-tp10-2026-MauroTorresGit/Tareas/obj/Debug/net10.0/ref/Tareas.dll

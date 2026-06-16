@@ -4,4 +4,9 @@ public class Tarea
     public int id { get; set; }
     public string title { get; set; }
     public bool completed { get; set; }
+
+    public string mostrarTarea()
+    {
+        return $"Id: {id} - Titulo: {title} - Completada: {completed}";
+    }
 }
